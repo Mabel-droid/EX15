@@ -1,3 +1,9 @@
+nav li {
+    display: inline;
+    padding: 10px;
+    border: solid rgb(94, 94, 94);
+}
+
 #page {
     display: flex;
     justify-content: center;
@@ -8,7 +14,6 @@
     width: clamp(200px, 65vw, 1000px);
     margin: 0;
     padding: 0;
-    object-fit: contain;
 }
 
 #carro ol {
