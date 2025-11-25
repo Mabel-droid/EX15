@@ -2,6 +2,7 @@ nav li {
     display: inline;
     padding: 10px;
     border: solid rgb(94, 94, 94);
+    border-radius: 10px;
 }
 
 #page {
